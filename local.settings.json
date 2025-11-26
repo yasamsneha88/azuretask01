@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "COSMOS_URI": "https://snehacosmo.documents.azure.com:443/",
+    "COSMOS_KEY": "9ZX4SDc3jLE6VPlFm3fgrmSBycoLz1bWqhlyn37DFhfydLFZmPytRGgwfFku7jqOv3tR87SlR1DnACDbA70AyQ==",
+    "COSMOS_DATABASE": "productdbs",
+    "COSMOS_CONTAINER": "productcontainers"
+  }
+}
